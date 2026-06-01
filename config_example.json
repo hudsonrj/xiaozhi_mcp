@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "xiaozhi-vision-local": {
+      "comment": "Configuração para execução local via stdio",
+      "command": "python",
+      "args": ["/home/hudson.santos/xiaozhi/server.py"],
+      "env": {
+        "AWS_BEARER_TOKEN_BEDROCK": "YOUR_AWS_BEDROCK_TOKEN_HERE",
+        "AWS_REGION": "us-east-1",
+        "BEDROCK_MODEL_ID": "us.anthropic.claude-sonnet-4-6",
+        "CLAUDE_CODE_USE_BEDROCK": "1"
+      }
+    },
+    "xiaozhi-vision-websocket": {
+      "comment": "Configuração para conexão WebSocket com Xiaozhi",
+      "url": "wss://api.xiaozhi.me/mcp/?token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYxOTY1NiwiYWdlbnRJZCI6MTk1MTIxNiwiZW5kcG9pbnRJZCI6ImFnZW50XzE5NTEyMTYiLCJwdXJwb3NlIjoibWNwLWVuZHBvaW50IiwiaWF0IjoxNzgwMzEyMzU0LCJleHAiOjE4MTE4Njk5NTR9.VlvWQOSpJfeqK1856zM4WD-QMmKFQp4Lf1GFR8Bmk_gubmqxPXBRQE0iq3-O-9mxhYG646AV33yNlDYHlW0sZg",
+      "transport": "websocket"
+    }
+  }
+}
